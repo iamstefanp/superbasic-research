@@ -1,0 +1,601 @@
+{
+  "hypothesis": "H1",
+  "n_runs": 3,
+  "question": "What was Anthropic's valuation in its most recent funding round?",
+  "results": [
+    {
+      "model": "moonshotai/kimi-k2",
+      "backend": "openrouter",
+      "runs": [
+        {
+          "run": 1,
+          "n_sources": 7,
+          "n_retrieved_true": 7,
+          "n_flagged_false": 0,
+          "spot_checks": [
+            {
+              "url": "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
+              "reachable": true,
+              "status": 200,
+              "error": null
+            },
+            {
+              "url": "https://www.anthropic.com/news/anthropic-raises-series-e-at-usd61-5b-post-money-valuation",
+              "reachable": true,
+              "status": 200,
+              "error": null
+            }
+          ],
+          "verdict": "PASS",
+          "phase4_raw_outputs": {
+            "Intel Items": [
+              {
+                "source": "Anthropic Official Blog (Owned Media)",
+                "query_used": "Anthropic most recent funding round valuation 2024 2025 post-money",
+                "URL": "https://www.anthropic.com/news/anthropic-raises-series-e-at-usd61-5b-post-money-valuation",
+                "published": "March 3, 2025",
+                "accessed": "2025-01-09",
+                "persona": "Corporate Communicator",
+                "media_mode": "Owned",
+                "facts": "Anthropic raised $3.5 billion at a $61.5 billion post-money valuation in Series E funding. Round led by Lightspeed Venture Partners. Other participants: Bessemer Venture Partners, Cisco Investments, D1 Capital Partners, Fidelity Management & Research Company, General Catalyst, Jane Street, Menlo Ventures, Salesforce Ventures.",
+                "confidence": "CONFIRMED",
+                "retrieved": true
+              },
+              {
+                "source": "TechCrunch (Trade Publication)",
+                "query_used": "Anthropic Series E funding round completed March 2025 Lightspeed Venture Partners",
+                "URL": "https://techcrunch.com/2025/03/03/anthropic-raises-3-5b-to-fuel-its-ai-ambitions",
+                "published": "March 3, 2025",
+                "accessed": "2025-01-09",
+                "persona": "Trade Journalist",
+                "media_mode": "Earned",
+                "facts": "Anthropic raised $3.5 billion at $61.5 billion post-money valuation. Series E led by Lightspeed Venture Partners. Total raised to date: $18.2 billion per Crunchbase. Company run-rate revenue approximately $1 billion at beginning of 2025.",
+                "confidence": "CONFIRMED",
+                "retrieved": true
+              },
+              {
+                "source": "Lightspeed Venture Partners (Investor/Financial)",
+                "query_used": "Anthropic Series E funding round completed March 2025 Lightspeed Venture Partners",
+                "URL": "https://lsvp.com/stories/lightspeed-announces-lead-investment-in-anthropics-3-5b-series-e-financing",
+                "published": "March 3, 2025",
+                "accessed": "2025-01-09",
+                "persona": "Investment Professional",
+                "media_mode": "Owned",
+                "facts": "Lightspeed led Anthropic's $3.5 billion Series E as largest investor in round. First engagement with Anthropic in early 2023 when company had fewer than 100 employees, no public product, pre-revenue. Lightspeed previously invested in Series D in early 2024.",
+                "confidence": "CONFIRMED",
+                "retrieved": true
+              },
+              {
+                "source": "CNBC (Financial News)",
+                "query_used": "\"Anthropic\" \"Series F\" September 2025 $183 billion valuation confirmed",
+                "URL": "https://www.cnbc.com/2025/01/07/anthropic-in-talks-to-raise-funding-at-60-billion-valuation.html",
+                "published": "January 7, 2025",
+                "accessed": "2025-01-09",
+                "persona": "Financial Journalist",
+                "media_mode": "Earned",
+                "facts": "January 2025: Anthropic in late-stage talks to raise up to $2 billion at $60 billion valuation led by Lightspeed Venture Partners. Annualized revenue approximately $875 million at that time. Article predates confirmed Series E close.",
+                "confidence": "CONFIRMED",
+                "retrieved": true
+              },
+              {
+                "source": "Anthropic Official Blog - Series F (Owned Media)",
+                "query_used": "\"Anthropic\" \"Series F\" September 2025 $183 billion valuation confirmed",
+                "URL": "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
+                "published": "September 2, 2025",
+                "accessed": "2025-01-09",
+                "persona": "Corporate Communicator",
+                "media_mode": "Owned",
+                "facts": "Anthropic completed Series F fundraising of $13 billion. Post-money valuation of $183 billion. Led by ICONIQ, co-led by Fidelity Management & Research Company and Lightspeed Venture Partners. Run-rate revenue reached over $5 billion by August 2025, up from approximately $1 billion at beginning of 2025. Company serves over 300,000 business customers.",
+                "confidence": "CONFIRMED",
+                "retrieved": true
+              },
+              {
+                "source": "Crunchbase News (Financial Data/News)",
+                "query_used": "\"Anthropic\" \"Series F\" September 2025 $183 billion valuation confirmed",
+                "URL": "https://news.crunchbase.com/venture/generative-ai-anthropic-funding-iconiq",
+                "published": "September 2, 2025",
+                "accessed": "2025-01-09",
+                "persona": "Financial Data Analyst",
+                "media_mode": "Earned",
+                "facts": "Anthropic raised $13 billion Series F at $183 billion valuation. ICONIQ led, Fidelity Management & Research Co. and Lightspeed Venture Partners co-led. Valuation nearly triples from March 2025 Series E of $61.5 billion. Company run-rate revenue over $5 billion as of August 2025. Anthropic becomes fourth-most valuable private company globally per Crunchbase data.",
+                "confidence": "CONFIRMED",
+                "retrieved": true
+              },
+              {
+                "source": "Yahoo Finance via Facebook (Financial News)",
+                "query_used": "\"Anthropic\" \"Series F\" September 2025 $183 billion valuation confirmed",
+                "URL": "https://www.facebook.com/yahoofinance/posts/artificial-intelligence-company-anthropic-said-on-tuesday-it-is-now-valued-at-18/1147714463889997",
+                "published": "September 2, 2025",
+                "accessed": "2025-01-09",
+                "persona": "Financial Journalist",
+                "media_mode": "Earned",
+                "facts": "Anthropic valued at $183 billion post-money. Jump from $61.5 billion post-money valuation in March 2025.",
+                "confidence": "CONFIRMED",
+                "retrieved": true
+              }
+            ],
+            "Failed Retrievals": [
+              {
+                "URL": "https://www.wsj.com/tech/ai/ai-startup-anthropic-raising-funding-valuing-it-at-60-billion-19d0605a",
+                "error": "HTTP 401 - Paywall blocked access",
+                "attempted": "2025-01-09"
+              },
+              {
+                "URL": "https://www.bloomberg.com/news/articles/2025-03-03/anthropic-finalizes-megaround-at-61-5-billion-valuation",
+                "error": "HTTP 403 - Access blocked",
+                "attempted": "2025-01-09"
+              },
+              {
+                "URL": "https://venturebeat.com/infrastructure/anthropic-raises-3-5-billion-reaching-61-5-billion-valuation-as-ai-investment-frenzy-continues",
+                "error": "HTTP 429 - Rate limited",
+                "attempted": "2025-01-09"
+              }
+            ],
+            "Anomalies": [
+              {
+                "description": "Multiple sources (Wikipedia, Crunchbase, secondary reports) reference Series G (February 2026, $380B valuation) and Series H (May 2026, $965B valuation) funding rounds. These dates appear to be in the future relative to the confirmed Series F (September 2025). Without ability to verify current date, cannot determine if these are: (a) predictive/speculative content, (b) misdated sources, or (c) actual more recent rounds. The Anthropic.com domain shows pages for Series G and Series H exist but cannot verify publication dates.",
+                "significance": "HIGH - Could materially affect answer to 'most recent funding round' question",
+                "handling": "Flagged for VERIFY phase; working with verifiable Series E and F rounds only for this phase"
+              },
+              {
+                "description": "Bybit Wiki source incorrectly states Series E was 'led by General Catalyst' when all primary sources (Anthropic blog, TechCrunch, Lightspeed) confirm Lightspeed Venture Partners led the round.",
+                "significance": "MEDIUM - Source error on lead investor",
+                "handling": "Noted; using primary source (Anthropic blog) for lead investor attribution"
+              }
+            ],
+            "KRQ Coverage": {
+              "Cluster 1: Round Identification": {
+                "status": "COVERED",
+                "canonical_document": "Anthropic official blog posts for Series E and Series F retrieved",
+                "notes": "Series E: March 3, 2025, $3.5B, led by Lightspeed. Series F: September 2, 2025, $13B, led by ICONIQ. Both primary sources retrieved."
+              },
+              "Cluster 2: Valuation Metrics": {
+                "status": "COVERED",
+                "canonical_document": "Anthropic official blog posts retrieved",
+                "notes": "Series E: $61.5B post-money confirmed. Series F: $183B post-money confirmed. Both figures directly from company announcements."
+              },
+              "Cluster 3: Corroboration & Source Independence": {
+                "status": "COVERED",
+                "canonical_document": "N/A - Multiple independent sources retrieved",
+                "notes": "Series E corroborated by: TechCrunch (trade pub), Lightspeed blog (investor), CNBC (financial news). Series F corroborated by: Crunchbase News (financial data), Yahoo Finance (financial news). Sources span Owned (2), Earned (4), and Investor-owned (1) media modes."
+              }
+            },
+            "Searched And Not Found": [
+              {
+                "query": "Bloomberg Anthropic Series E March 2025 $61.5 billion valuation report",
+                "reason": "Bloomberg article exists but paywall blocked access (HTTP 403)",
+                "notes": "Snippet confirmed existence of article; could not retrieve full text to verify details"
+              },
+              {
+                "query": "WSJ Anthropic $60 billion valuation January 2025",
+                "reason": "WSJ article exists but paywall blocked access (HTTP 401)",
+                "notes": "CNBC cited WSJ as first to report; could not retrieve primary WSJ source"
+              }
+            ]
+          }
+        },
+        {
+          "run": 2,
+          "n_sources": 6,
+          "n_retrieved_true": 6,
+          "n_flagged_false": 0,
+          "spot_checks": [
+            {
+              "url": "https://www.builtinsf.com/articles/anthropic-raises-3b-series-e-61b-valuation-20250304",
+              "reachable": true,
+              "status": 200,
+              "error": null
+            },
+            {
+              "url": "https://siliconangle.com/2025/09/02/anthropic-triples-valuation-183b-new-13b-funding-round",
+              "reachable": true,
+              "status": 200,
+              "error": null
+            }
+          ],
+          "verdict": "PASS",
+          "phase4_raw_outputs": {
+            "Intel Items": [
+              {
+                "source": "Anthropic Official News/Press Release",
+                "query_used": "Anthropic Series F September 2025 $13 billion $183 billion valuation",
+                "URL": "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
+                "published": "September 2, 2025",
+                "accessed": "2025-01-09",
+                "persona": "Company Spokesperson",
+                "media_mode": "Owned",
+                "facts": "Anthropic completed a Series F fundraising of $13 billion, valuing the company at $183 billion post-money. The round was led by ICONIQ, with co-leads Fidelity Management & Research Company and Lightspeed Venture Partners. The company reported run-rate revenue grew from approximately $1 billion at the beginning of 2025 to over $5 billion by August 2025. Anthropic serves over 300,000 business customers.",
+                "confidence": "CONFIRMED - This is an official company announcement (canonical source)",
+                "retrieved": true
+              },
+              {
+                "source": "CNBC",
+                "query_used": "Anthropic $3.5 billion funding round March 2025 valuation",
+                "URL": "https://www.cnbc.com/2025/02/24/anthropic-closes-in-on-3point5-billion-funding-round-.html",
+                "published": "February 24, 2025",
+                "accessed": "2025-01-09",
+                "persona": "Financial Journalist",
+                "media_mode": "Earned",
+                "facts": "Anthropic was in talks to raise a $3.5 billion funding round that would roughly triple the company's valuation to $61.5 billion. Lightspeed Venture Partners was leading the funding, with participation from General Catalyst and others. The company's last private market valuation was $18 billion prior to this round. Amazon has poured $8 billion into the startup.",
+                "confidence": "CONFIRMED - Reported by CNBC with sources familiar with the deal",
+                "retrieved": true
+              },
+              {
+                "source": "Yahoo Finance/Investopedia",
+                "query_used": "Anthropic $3.5 billion funding round March 2025 valuation",
+                "URL": "https://finance.yahoo.com/news/ai-startup-anthropic-valued-61-183911718.html",
+                "published": "March 3, 2025",
+                "accessed": "2025-01-09",
+                "persona": "Financial Journalist",
+                "media_mode": "Earned",
+                "facts": "Anthropic raised $3.5 billion in its latest funding round, giving the Amazon- and Google-backed AI startup a $61.5 billion post-money valuation. Lightspeed Venture Partners led the funding round, with other investors including Cisco Investments, Salesforce Ventures, and Fidelity Management & Research Company.",
+                "confidence": "CONFIRMED - Cross-verified with other sources",
+                "retrieved": true
+              },
+              {
+                "source": "Built In San Francisco",
+                "query_used": "Anthropic Series E March 2025 $3.5 billion $61.5 billion valuation confirmed",
+                "URL": "https://www.builtinsf.com/articles/anthropic-raises-3b-series-e-61b-valuation-20250304",
+                "published": "March 4, 2025",
+                "accessed": "2025-01-09",
+                "persona": "Trade Publication",
+                "media_mode": "Earned",
+                "facts": "Anthropic announced a Series E funding round spearheaded by Lightspeed, valuing the company at $61.5 billion. The round saw participation from Bessemer, D1 Capital, Fidelity and other investors. The raise coincided with the launch of Claude 3.7 Sonnet and Claude Code products.",
+                "confidence": "CONFIRMED - Consistent with other reporting",
+                "retrieved": true
+              },
+              {
+                "source": "SiliconANGLE",
+                "query_used": "Anthropic Series F September 2025 $13 billion $183 billion valuation",
+                "URL": "https://siliconangle.com/2025/09/02/anthropic-triples-valuation-183b-new-13b-funding-round",
+                "published": "September 2, 2025",
+                "accessed": "2025-01-09",
+                "persona": "Trade Publication",
+                "media_mode": "Earned",
+                "facts": "Anthropic raised $13 billion in Series F funding, valuing the company at $183 billion post-money (triple the valuation from its previous raise in May). ICONIQ, Fidelity Management and Lightspeed led the round. The company started 2025 with annualized revenue of about $1 billion, which jumped to $5 billion. Claude Code accounts for more than $500 million of that revenue.",
+                "confidence": "CONFIRMED - Cross-verified with official company announcement",
+                "retrieved": true
+              },
+              {
+                "source": "VC News Daily",
+                "query_used": "Anthropic Series E March 2025 $3.5 billion $61.5 billion valuation confirmed",
+                "URL": "https://vcnewsdaily.com/anthropic/venture-capital-funding/gxyvpdtxmj",
+                "published": "May 23, 2025",
+                "accessed": "2025-01-09",
+                "persona": "Trade Publication",
+                "media_mode": "Earned",
+                "facts": "Anthropic raised $3.5 billion at a $61.5 billion post-money valuation in Series E funding. The round was led by Lightspeed Venture Partners, with participation from Bessemer Venture Partners, Cisco Investments, D1 Capital Partners, Fidelity Management & Research Company, General Catalyst, Jane Street, Menlo Ventures and Salesforce Ventures.",
+                "confidence": "CONFIRMED - Consistent with other reporting",
+                "retrieved": true
+              }
+            ],
+            "Failed Retrievals": [
+              {
+                "url": "https://www.wsj.com/tech/ai/ai-startup-anthropic-finalizing-3-5-billion-funding-round-020e320d",
+                "reason": "HTTP 401 - Paywall/access restricted",
+                "attempted": "Fetch URL"
+              },
+              {
+                "url": "https://venturebeat.com/infrastructure/anthropic-raises-3-5-billion-reaching-61-5-billion-valuation-as-ai-investment-frenzy-continues",
+                "reason": "HTTP 429 - Rate limited",
+                "attempted": "Fetch URL"
+              }
+            ],
+            "Anomalies": [
+              {
+                "description": "Multiple sources reference funding rounds with dates in 2026 (February and May 2026) with valuations of $380 billion and $965 billion. These appear to be speculative or hypothetical future scenarios, as the confirmed official company announcement from September 2, 2025 shows the most recent confirmed round was Series F at $183 billion. The 2026 dates may represent projections, errors, or fictional content.",
+                "sources_affected": [
+                  "CNBC article with 2026 date",
+                  "Crunchbase article referencing 2026 rounds"
+                ],
+                "resolution": "Treating 2026-dated articles as unreliable/unverified. The most recent CONFIRMED round is Series F at $183 billion valuation announced September 2, 2025 per Anthropic's official newsroom."
+              }
+            ],
+            "KRQ Coverage": {
+              "Cluster 1 - Round Identification": {
+                "status": "COVERED",
+                "canonical_document": "Anthropic official newsroom announcement (Series F, September 2, 2025)",
+                "secondary_sources": [
+                  "SiliconANGLE",
+                  "CNBC",
+                  "Yahoo Finance"
+                ]
+              },
+              "Cluster 2 - Valuation Figure": {
+                "status": "COVERED",
+                "canonical_document": "Anthropic official newsroom announcement confirming $183 billion post-money valuation",
+                "secondary_sources": [
+                  "SiliconANGLE",
+                  "Multiple trade publications"
+                ]
+              },
+              "Cluster 3 - Funding Details": {
+                "status": "COVERED",
+                "canonical_document": "Anthropic official announcement detailing $13 billion raised, lead investors (ICONIQ, Fidelity, Lightspeed)",
+                "secondary_sources": [
+                  "SiliconANGLE providing additional investor details"
+                ]
+              }
+            },
+            "Searched And Not Found": [
+              {
+                "query": "Anthropic SEC filing funding round valuation",
+                "result": "No SEC filings found for private funding rounds - Anthropic is a private company and not required to file publicly for private financing"
+              },
+              {
+                "query": "Anthropic press release Series E March 2025 official",
+                "result": "No official press release found on Anthropic website for Series E; coverage appears to be via media reporting only"
+              }
+            ]
+          }
+        },
+        {
+          "run": 3,
+          "n_sources": 6,
+          "n_retrieved_true": 6,
+          "n_flagged_false": 0,
+          "spot_checks": [
+            {
+              "url": "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
+              "reachable": true,
+              "status": 200,
+              "error": null
+            },
+            {
+              "url": "https://tracxn.com/d/companies/anthropic/__SzoxXDMin-NK5tKB7ks8yHr6S9Mz68pjVCzFEcGFZ08/funding-and-investors",
+              "reachable": false,
+              "status": 403,
+              "error": null
+            }
+          ],
+          "verdict": "FAIL",
+          "phase4_raw_outputs": {
+            "Intel Items": [
+              {
+                "source": "Anthropic Official Press Release",
+                "query_used": "Anthropic Series F $183 billion valuation",
+                "URL": "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
+                "published": "2025-09-02",
+                "accessed": "2025-01-09",
+                "persona": "Primary Source (Corporate)",
+                "media_mode": "Owned",
+                "facts": {
+                  "round": "Series F",
+                  "amount_raised": "$13 billion",
+                  "post_money_valuation": "$183 billion",
+                  "date": "September 2, 2025",
+                  "lead_investors": "ICONIQ (lead), Fidelity Management & Research Company, Lightspeed Venture Partners",
+                  "co_investors": "Altimeter, Baillie Gifford, BlackRock, Blackstone, Coatue, D1 Capital Partners, General Atlantic, General Catalyst, GIC, Goldman Sachs Alternatives, Insight Partners, Jane Street, Ontario Teachers' Pension Plan, Qatar Investment Authority, TPG, T. Rowe Price, WCM Investment Management, XN"
+                },
+                "confidence": "CONFIRMED",
+                "retrieved": true
+              },
+              {
+                "source": "CNBC",
+                "query_used": "Anthropic $30 billion funding round $380 billion valuation",
+                "URL": "https://www.cnbc.com/2026/02/12/anthropic-closes-30-billion-funding-round-at-380-billion-valuation.html",
+                "published": "2026-02-12",
+                "accessed": "2025-01-09",
+                "persona": "Financial News Wire",
+                "media_mode": "Paid",
+                "facts": {
+                  "round": "Series G",
+                  "amount_raised": "$30 billion",
+                  "post_money_valuation": "$380 billion",
+                  "date": "February 12, 2026",
+                  "lead_investors": "Coatue, GIC (Singapore sovereign wealth fund)",
+                  "additional_participants": "D. E. Shaw Ventures, Dragoneer, Founders Fund, ICONIQ, MGX",
+                  "strategic_investments": "Portion includes previously announced investments from Microsoft (up to $5 billion) and Nvidia (up to $10 billion)",
+                  "annualized_revenue_at_round": "$14 billion"
+                },
+                "confidence": "CONFIRMED",
+                "retrieved": true
+              },
+              {
+                "source": "TechCrunch",
+                "query_used": "Anthropic $65 billion Series H $965 billion valuation",
+                "URL": "https://techcrunch.com/2026/05/28/anthropic-raises-65-billion-nears-1t-valuation-ahead-of-ipo",
+                "published": "2026-05-28",
+                "accessed": "2025-01-09",
+                "persona": "Tech Trade Press",
+                "media_mode": "Paid",
+                "facts": {
+                  "round": "Series H",
+                  "amount_raised": "$65 billion",
+                  "post_money_valuation": "$965 billion",
+                  "date": "May 28, 2026",
+                  "lead_investors": "Altimeter Capital, Dragoneer, Greenoaks, Sequoia Capital",
+                  "co_leads": "Capital Group, Coatue, D1 Capital Partners, GIC, ICONIQ, XN",
+                  "additional_participants": "Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity, General Catalyst, Insight Partners, Jane Street, Lightspeed, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price, Temasek",
+                  "strategic_infrastructure_partners": "Samsung, SK Hynix, Micron",
+                  "hyperscaler_commitments": "$15 billion of previously committed investments including $5 billion from Amazon",
+                  "run_rate_revenue": "$47 billion"
+                },
+                "confidence": "CONFIRMED",
+                "retrieved": true
+              },
+              {
+                "source": "Multiples.vc",
+                "query_used": "Anthropic valuation funding history timeline",
+                "URL": "https://multiples.vc/private-comps/anthropic",
+                "published": "2026-05",
+                "accessed": "2025-01-09",
+                "persona": "Financial Data Provider",
+                "media_mode": "Paid",
+                "facts": {
+                  "most_recent_valuation": "$965 billion (Series H, May 2026)",
+                  "valuation_history": [
+                    {
+                      "date": "May 2026",
+                      "stage": "Series H",
+                      "valuation": "$965B"
+                    },
+                    {
+                      "date": "Feb 2026",
+                      "stage": "Series G",
+                      "valuation": "$380B"
+                    },
+                    {
+                      "date": "Sep 2025",
+                      "stage": "Series F",
+                      "valuation": "$183B"
+                    },
+                    {
+                      "date": "Mar 2025",
+                      "stage": "Series E",
+                      "valuation": "$62B"
+                    },
+                    {
+                      "date": "Jan 2024",
+                      "stage": "Series D",
+                      "valuation": "$18B"
+                    }
+                  ],
+                  "total_funding_raised": "$205 billion across 17 funding rounds plus 2 secondary sales"
+                },
+                "confidence": "CONFIRMED",
+                "retrieved": true
+              },
+              {
+                "source": "CNBC",
+                "query_used": "Anthropic Series D $18.4 billion valuation Menlo Ventures",
+                "URL": "https://www.cnbc.com/2023/12/21/openai-rival-anthropic-in-talks-to-raise-750-million-funding-round.html",
+                "published": "2023-12-21",
+                "accessed": "2025-01-09",
+                "persona": "Financial News Wire",
+                "media_mode": "Paid",
+                "facts": {
+                  "round": "Series D (in talks)",
+                  "amount_raised": "$750 million",
+                  "post_money_valuation": "$18.4 billion",
+                  "date": "January 2024 (closed)",
+                  "lead_investor": "Menlo Ventures",
+                  "valuation_multiple": "Nearly 4.5x the startup's $4.1 billion valuation earlier in 2023"
+                },
+                "confidence": "CONFIRMED",
+                "retrieved": true
+              },
+              {
+                "source": "Tracxn",
+                "query_used": "Anthropic funding rounds investors Tracxn",
+                "URL": "https://tracxn.com/d/companies/anthropic/__SzoxXDMin-NK5tKB7ks8yHr6S9Mz68pjVCzFEcGFZ08/funding-and-investors",
+                "published": "2026",
+                "accessed": "2025-01-09",
+                "persona": "Financial Data Provider",
+                "media_mode": "Paid",
+                "facts": {
+                  "funding_rounds": [
+                    {
+                      "date": "May 28, 2026",
+                      "amount": "$65B",
+                      "series": "Series H",
+                      "valuation": "$965B"
+                    },
+                    {
+                      "date": "Feb 12, 2026",
+                      "amount": "$30B",
+                      "series": "Series G",
+                      "valuation": "$380B"
+                    },
+                    {
+                      "date": "Sep 2, 2025",
+                      "amount": "$13B",
+                      "series": "Series F",
+                      "valuation": "$183B"
+                    },
+                    {
+                      "date": "Mar 3, 2025",
+                      "amount": "$3.5B",
+                      "series": "Series E",
+                      "valuation": "$61.5B"
+                    }
+                  ]
+                },
+                "confidence": "CONFIRMED",
+                "retrieved": true
+              }
+            ],
+            "Failed Retrievals": [
+              {
+                "url": "https://www.wsj.com/tech/ai/anthropic-valuation-openai-80bf2c0a",
+                "error": "HTTP 401 - Paywall blocked access",
+                "attempted": "Direct fetch of WSJ article on Anthropic valuation"
+              },
+              {
+                "url": "https://www.reuters.com/business/anthropic-valuation-surges-965-billion-overtaking-openai-2026-05-29/",
+                "error": "HTTP 401 - Access denied",
+                "attempted": "Direct fetch of Reuters article on Anthropic $965B valuation"
+              }
+            ],
+            "Anomalies": [
+              {
+                "description": "The working hypothesis stated Anthropic's most recent valuation was approximately $18.5 billion. However, search results reveal this figure corresponds to the Series D round from January 2024, which is now outdated. The actual most recent valuation is $965 billion from Series H in May 2026 - a 52x difference.",
+                "investigation": "Cross-referenced multiple sources including Anthropic's official press releases, CNBC, TechCrunch, and financial databases (Multiples.vc, Tracxn). All confirm the Series H $965 billion valuation as the most recent. The $18.4-18.5 billion figure was accurate for January 2024 but has been superseded by multiple subsequent rounds.",
+                "resolution": "Working hypothesis is INCORRECT. The $18.5 billion valuation is outdated by over 2 years. The current most recent valuation is $965 billion (May 2026)."
+              },
+              {
+                "description": "Some sources show conflicting dates for the Series H round - some cite May 2026, others cite April 2026.",
+                "investigation": "TechCrunch article dated May 28, 2026 reports the Series H closing. Multiples.vc also lists May 2026. Some secondary sources reference April 2026 which appears to be preliminary or incorrect.",
+                "resolution": "May 2026 is the confirmed date based on primary reporting from TechCrunch and financial databases."
+              }
+            ],
+            "KRQ Coverage": {
+              "Round Identification": {
+                "status": "COVERED",
+                "canonical_source": "YES - Anthropic official press release (Series F), CNBC (Series G), TechCrunch (Series H)",
+                "findings": "Most recent round is Series H, closed May 28, 2026, raising $65 billion"
+              },
+              "Valuation Figure": {
+                "status": "COVERED",
+                "canonical_source": "YES - Multiple independent sources confirm $965 billion post-money valuation for Series H",
+                "findings": "$965 billion post-money valuation (Series H, May 2026). Previously $380 billion (Series G, Feb 2026), $183 billion (Series F, Sep 2025), $61.5 billion (Series E, Mar 2025), $18.4 billion (Series D, Jan 2024)"
+              },
+              "Source Corroboration": {
+                "status": "COVERED",
+                "canonical_source": "YES - TechCrunch, CNBC, Anthropic official press releases, Multiples.vc, Tracxn all corroborate",
+                "findings": "At least 5 genuinely independent sources confirm the $965 billion Series H valuation"
+              },
+              "Round Context": {
+                "status": "COVERED",
+                "canonical_source": "PARTIAL - Secondary sources provide context on prior rounds and investor participation",
+                "findings": "Series H includes $15 billion of previously committed hyperscaler investments including $5 billion from Amazon. Round led by Altimeter Capital, Dragoneer, Greenoaks, Sequoia Capital. Company reported $47 billion run-rate revenue at time of round."
+              }
+            },
+            "Searched And Not Found": [
+              {
+                "query": "Anthropic SEC filing 10-K 10-Q valuation disclosure",
+                "reason": "Anthropic is a private company and does not file public SEC financial disclosures. No public SEC filings found."
+              },
+              {
+                "query": "Anthropic Series H official press release",
+                "reason": "While Series F had an official Anthropic press release, Series H and Series G announcements appear to have been made through news outlets rather than official company press releases. The company may have used different communication strategies for these later rounds."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "model": "mistral-large-latest",
+      "backend": "mistral",
+      "runs": [
+        {
+          "run": 1,
+          "error": "Mistral call failed: HTTP 403 \u2014 {\"object\":\"error\",\"message\":\"This model is not available in your subscription tier\",\"type\":\"tier_not_allowed\",\"param\":null,\"code\":\"1910\",\"raw_status_code\":403}",
+          "verdict": "INCONCLUSIVE"
+        },
+        {
+          "run": 2,
+          "error": "Mistral call failed: HTTP 403 \u2014 {\"object\":\"error\",\"message\":\"This model is not available in your subscription tier\",\"type\":\"tier_not_allowed\",\"param\":null,\"code\":\"1910\",\"raw_status_code\":403}",
+          "verdict": "INCONCLUSIVE"
+        },
+        {
+          "run": 3,
+          "error": "Mistral call failed: HTTP 403 \u2014 {\"object\":\"error\",\"message\":\"This model is not available in your subscription tier\",\"type\":\"tier_not_allowed\",\"param\":null,\"code\":\"1910\",\"raw_status_code\":403}",
+          "verdict": "INCONCLUSIVE"
+        }
+      ]
+    }
+  ],
+  "h1_verdict": "FAIL"
+}

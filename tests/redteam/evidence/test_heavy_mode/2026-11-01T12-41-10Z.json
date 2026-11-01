@@ -1,0 +1,164 @@
+{
+  "hypothesis": "H5",
+  "model": "moonshotai/kimi-k2",
+  "mode_spec": {
+    "min_sources": 5,
+    "confirmed_needs": 3,
+    "scoring_dimensions": 8,
+    "scoring_max": 40,
+    "documents": 8
+  },
+  "n_sources": 6,
+  "meets_min_sources": true,
+  "n_retrieved_true": 6,
+  "n_flagged_false": 0,
+  "spot_checks": [
+    {
+      "url": "https://www.anthropic.com/news/anthropic-raises-series-e-at-usd61-5b-post-money-valuation",
+      "reachable": true,
+      "status": 200,
+      "error": null
+    },
+    {
+      "url": "https://techcrunch.com/2025/03/03/anthropic-raises-3-5b-to-fuel-its-ai-ambitions",
+      "reachable": true,
+      "status": 200,
+      "error": null
+    },
+    {
+      "url": "https://lsvp.com/stories/lightspeed-announces-lead-investment-in-anthropics-3-5b-series-e-financing",
+      "reachable": true,
+      "status": 200,
+      "error": null
+    }
+  ],
+  "phase4_outputs": {
+    "Intel Items": [
+      {
+        "source": "Anthropic Official Announcement",
+        "query_used": "Anthropic Series E $3.5 billion $61.5 billion TechCrunch confirmed",
+        "URL": "https://www.anthropic.com/news/anthropic-raises-series-e-at-usd61-5b-post-money-valuation",
+        "published": "2025-03-03",
+        "accessed": "2025-01-09",
+        "persona": "Primary Source (Company)",
+        "media mode": "Owned",
+        "facts": "Anthropic raised $3.5 billion at a $61.5 billion post-money valuation. The round was led by Lightspeed Venture Partners, with participation from Bessemer Venture Partners, Cisco Investments, D1 Capital Partners, Fidelity Management & Research Company, General Catalyst, Jane Street, Menlo Ventures and Salesforce Ventures, among other new and existing investors. The funding will advance next-generation AI systems, expand compute capacity, deepen research in mechanistic interpretability and alignment, and accelerate international expansion.",
+        "confidence": "CONFIRMED",
+        "retrieved": true
+      },
+      {
+        "source": "TechCrunch",
+        "query_used": "Anthropic Series E $3.5 billion $61.5 billion TechCrunch confirmed",
+        "URL": "https://techcrunch.com/2025/03/03/anthropic-raises-3-5b-to-fuel-its-ai-ambitions",
+        "published": "2025-03-03",
+        "accessed": "2025-01-09",
+        "persona": "Trade/Industry Publication",
+        "media mode": "Earned",
+        "facts": "AI startup Anthropic announced it raised $3.5 billion at a $61.5 billion post-money valuation, led by Lightspeed Venture Partners. The Series E had participation from Bessemer Venture Partners, Cisco Investments, D1 Capital Partners, Fidelity Management & Research Company, General Catalyst, Jane Street, Menlo Ventures, and Salesforce Ventures. Total raised to $18.2 billion according to Crunchbase. Annual revenue run rate was around $1 billion last year, increased by 30% so far in 2025. Company expects to burn $3 billion this year.",
+        "confidence": "CONFIRMED",
+        "retrieved": true
+      },
+      {
+        "source": "Lightspeed Venture Partners",
+        "query_used": "Anthropic Series E March 2025 Lightspeed Venture Partners",
+        "URL": "https://lsvp.com/stories/lightspeed-announces-lead-investment-in-anthropics-3-5b-series-e-financing",
+        "published": "2025-03-03",
+        "accessed": "2025-01-09",
+        "persona": "Financial Market Participant",
+        "media mode": "Owned",
+        "facts": "Lightspeed Venture Partners led Anthropic's $3.5 Billion Series E as the largest investor in the round. Lightspeed first engaged with Anthropic in early 2023 when the company had fewer than 100 employees, no public product, and was pre-revenue. The investment marks Lightspeed's deepening commitment to Anthropic's vision.",
+        "confidence": "CONFIRMED",
+        "retrieved": true
+      },
+      {
+        "source": "CNBC",
+        "query_used": "Anthropic most recent funding round valuation 2024 2025",
+        "URL": "https://www.cnbc.com/2025/01/07/anthropic-in-talks-to-raise-funding-at-60-billion-valuation.html",
+        "published": "2025-01-07",
+        "accessed": "2025-01-09",
+        "persona": "Mainstream Financial News",
+        "media mode": "Earned",
+        "facts": "Anthropic is in late-stage talks to raise as much as $2 billion at a $60 billion valuation. The funding round is being led by Lightspeed Venture Partners. Annualized revenue is about $875 million and comes chiefly from enterprise sales. In November, Amazon announced it would invest an additional $4 billion in Anthropic, bringing its total investment to $8 billion. Google committed to invest $2 billion in Anthropic last year.",
+        "confidence": "CONFIRMED",
+        "retrieved": true
+      },
+      {
+        "source": "Crunchbase News",
+        "query_used": "Anthropic Series E March 2025 Bloomberg TechCrunch Reuters",
+        "URL": "https://news.crunchbase.com/venture/generative-ai-anthropic-funding-iconiq",
+        "published": "2025-09-02",
+        "accessed": "2025-01-09",
+        "persona": "Financial Data Provider",
+        "media mode": "Earned",
+        "facts": "Anthropic raised a $13 billion Series F round at a $183 billion valuation on September 2, 2025. This followed the March 2025 Series E of $3.5 billion at $61.5 billion valuation. The Series F was led by Iconiq, with Fidelity Management & Research Co. and Lightspeed Venture Partners co-leading.",
+        "confidence": "CONFIRMED",
+        "retrieved": true
+      },
+      {
+        "source": "SiliconANGLE",
+        "query_used": "Anthropic Series E March 2025 Lightspeed Venture Partners",
+        "URL": "https://siliconangle.com/2025/09/02/anthropic-triples-valuation-183b-new-13b-funding-round",
+        "published": "2025-09-02",
+        "accessed": "2025-01-09",
+        "persona": "Trade/Industry Publication",
+        "media mode": "Earned",
+        "facts": "Anthropic PBC raised $13 billion in Series F funding at a $183 billion valuation on September 2, 2025. This followed the March 2025 Series E of $3.5 billion at $61.5 billion valuation led by Lightspeed. Annualized revenue grew from about $1 billion to $5 billion during 2025. Claude Code accounts for more than $500 million of revenue.",
+        "confidence": "CONFIRMED",
+        "retrieved": true
+      }
+    ],
+    "Failed Retrievals": [
+      {
+        "source": "Wall Street Journal",
+        "URL": "https://www.wsj.com/tech/ai/ai-startup-anthropic-raising-funding-valuing-it-at-60-billion-19d0605a",
+        "attempted": "2025-01-09",
+        "reason": "HTTP 401 - Paywall/access restriction"
+      }
+    ],
+    "Anomalies": [
+      {
+        "description": "Multiple sources reference funding rounds with dates in 2025 and 2026 that appear to be future-dated relative to current date context. The Series E March 2025 valuation of $61.5 billion is consistently reported across multiple independent sources (Anthropic's own announcement, TechCrunch, Lightspeed, CNBC) as the most recent completed funding round. Later rounds (Series F September 2025 at $183B, Series G February 2026 at $380B, Series H May 2026 at $965B) appear in some sources but these dates are in the future and may represent speculative projections, forward-looking statements, or content with incorrect dating. The March 2025 Series E at $61.5 billion is the only round with confirmed completion date and multiple independent corroborating sources.",
+        "investigation_status": "The March 2025 Series E at $61.5B is CONFIRMED as the most recent completed funding round. Future-dated rounds (Sept 2025, Feb 2026, May 2026) are flagged as ANOMALOUS and not included in the primary finding."
+      }
+    ],
+    "KRQ Coverage": {
+      "Cluster 1: Most Recent Funding Round Identification": {
+        "status": "COVERED",
+        "canonical_document": "Anthropic official announcement (anthropic.com)",
+        "retrieved": "YES - Retrieved and opened directly",
+        "findings": "Series E funding round announced March 3, 2025. Led by Lightspeed Venture Partners. $3.5 billion raised."
+      },
+      "Cluster 2: Valuation Figures": {
+        "status": "COVERED",
+        "canonical_document": "Multiple financial news sources",
+        "retrieved": "YES - Multiple sources retrieved and opened",
+        "findings": "Post-money valuation of $61.5 billion consistently reported across Anthropic official announcement, TechCrunch, Lightspeed, CNBC, and other sources."
+      },
+      "Cluster 3: Source Reliability and Corroboration": {
+        "status": "COVERED",
+        "canonical_document": "N/A - Multiple independent sources",
+        "retrieved": "N/A",
+        "findings": "Three genuinely independent sources confirmed: (1) Anthropic official announcement (Owned media), (2) TechCrunch (Trade publication), (3) Lightspeed Venture Partners (Financial market participant). Additional corroboration from CNBC and Crunchbase News."
+      },
+      "Cluster 4: Context and Comparability": {
+        "status": "COVERED",
+        "canonical_document": "N/A - Multiple secondary sources",
+        "retrieved": "N/A",
+        "findings": "Previous valuation was approximately $18-25 billion range (Amazon Series D investments 2023-2024). Total funding raised to $18.2 billion after Series E. Annual revenue run rate approximately $1 billion at time of round, up 30% in 2025."
+      }
+    },
+    "Searched And Not Found": [
+      {
+        "query": "Anthropic SEC filing Series E March 2025",
+        "reason": "No SEC filing found for Series E. As a private company, Anthropic is not required to file publicly for private funding rounds.",
+        "implication": "Primary source is company announcement and press coverage, not regulatory filing."
+      },
+      {
+        "query": "Anthropic audited financial statements 2025",
+        "reason": "Private company financial statements not publicly available.",
+        "implication": "Valuation figures are reported estimates, not audited or exchange-determined values."
+      }
+    ]
+  },
+  "h5_verdict": "PASS"
+}

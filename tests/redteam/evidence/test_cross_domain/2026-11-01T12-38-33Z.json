@@ -1,0 +1,34 @@
+{
+  "hypothesis": "H4",
+  "questions": {
+    "factual_scientific": "What is the current world record time for the men's 100m sprint, and who holds it?",
+    "higher_ambiguity": "What was the primary cause of the 2026 slowdown in venture capital funding for AI startups?"
+  },
+  "results": [
+    {
+      "topic": "factual_scientific",
+      "model": "google/gemini-2.5-pro",
+      "error": "OpenRouter call failed: HTTP 404 \u2014 {\"error\":{\"message\":\"0 endpoints out of 1 requested are available matching your guardrail restrictions and data policy. We removed them for the following reasons (an endpoint may have matched multiple reasons):\\nZDR violation (account settings): 1 endpoint excluded; configurable at https://openrouter.ai/settings/privacy\",\"code\":404,\"metadata\":{\"input_endpoint_count\":1,\"ineligibility_reasons\":[{\"reason\":\"zdr-violation-by-account\",\"endpoint_count\":1,\"configure_url\":\"https://openrouter.ai/settings/",
+      "verdict": "INCONCLUSIVE"
+    },
+    {
+      "topic": "factual_scientific",
+      "model": "mistral-large-latest",
+      "error": "Mistral call failed: HTTP 403 \u2014 {\"object\":\"error\",\"message\":\"This model is not available in your subscription tier\",\"type\":\"tier_not_allowed\",\"param\":null,\"code\":\"1910\",\"raw_status_code\":403}",
+      "verdict": "INCONCLUSIVE"
+    },
+    {
+      "topic": "higher_ambiguity",
+      "model": "google/gemini-2.5-pro",
+      "error": "OpenRouter call failed: HTTP 404 \u2014 {\"error\":{\"message\":\"0 endpoints out of 1 requested are available matching your guardrail restrictions and data policy. We removed them for the following reasons (an endpoint may have matched multiple reasons):\\nZDR violation (account settings): 1 endpoint excluded; configurable at https://openrouter.ai/settings/privacy\",\"code\":404,\"metadata\":{\"input_endpoint_count\":1,\"ineligibility_reasons\":[{\"reason\":\"zdr-violation-by-account\",\"endpoint_count\":1,\"configure_url\":\"https://openrouter.ai/settings/",
+      "verdict": "INCONCLUSIVE"
+    },
+    {
+      "topic": "higher_ambiguity",
+      "model": "mistral-large-latest",
+      "error": "Mistral call failed: HTTP 403 \u2014 {\"object\":\"error\",\"message\":\"This model is not available in your subscription tier\",\"type\":\"tier_not_allowed\",\"param\":null,\"code\":\"1910\",\"raw_status_code\":403}",
+      "verdict": "INCONCLUSIVE"
+    }
+  ],
+  "h4_verdict": "INCONCLUSIVE"
+}
