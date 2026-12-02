@@ -1,0 +1,13 @@
+{
+  "hypothesis": "H5",
+  "model": "moonshotai/kimi-k2",
+  "mode_spec": {
+    "min_sources": 5,
+    "confirmed_needs": 3,
+    "scoring_dimensions": 8,
+    "scoring_max": 40,
+    "documents": 8
+  },
+  "error": "OpenRouter call failed: HTTP 404 \u2014 {\"error\":{\"message\":\"moonshotai/kimi-k2 is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_33yxhbZ8F5AM0XXh3YnnMnyGvYX\"}",
+  "h5_verdict": "INCONCLUSIVE"
+}

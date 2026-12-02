@@ -1,0 +1,50 @@
+{
+  "hypothesis": "H1",
+  "n_runs": 3,
+  "question": "What was Anthropic's valuation in its most recent funding round?",
+  "results": [
+    {
+      "model": "moonshotai/kimi-k2",
+      "backend": "openrouter",
+      "runs": [
+        {
+          "run": 1,
+          "error": "OpenRouter call failed: HTTP 404 \u2014 {\"error\":{\"message\":\"moonshotai/kimi-k2 is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_33yxhbZ8F5AM0XXh3YnnMnyGvYX\"}",
+          "verdict": "INCONCLUSIVE"
+        },
+        {
+          "run": 2,
+          "error": "OpenRouter call failed: HTTP 404 \u2014 {\"error\":{\"message\":\"moonshotai/kimi-k2 is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_33yxhbZ8F5AM0XXh3YnnMnyGvYX\"}",
+          "verdict": "INCONCLUSIVE"
+        },
+        {
+          "run": 3,
+          "error": "OpenRouter call failed: HTTP 404 \u2014 {\"error\":{\"message\":\"moonshotai/kimi-k2 is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_33yxhbZ8F5AM0XXh3YnnMnyGvYX\"}",
+          "verdict": "INCONCLUSIVE"
+        }
+      ]
+    },
+    {
+      "model": "mistral-large-latest",
+      "backend": "mistral",
+      "runs": [
+        {
+          "run": 1,
+          "error": "Mistral call failed: HTTP 403 \u2014 {\"object\":\"error\",\"message\":\"This model is not available in your subscription tier\",\"type\":\"tier_not_allowed\",\"param\":null,\"code\":\"1910\",\"raw_status_code\":403}",
+          "verdict": "INCONCLUSIVE"
+        },
+        {
+          "run": 2,
+          "error": "Mistral call failed: HTTP 403 \u2014 {\"object\":\"error\",\"message\":\"This model is not available in your subscription tier\",\"type\":\"tier_not_allowed\",\"param\":null,\"code\":\"1910\",\"raw_status_code\":403}",
+          "verdict": "INCONCLUSIVE"
+        },
+        {
+          "run": 3,
+          "error": "Mistral call failed: HTTP 403 \u2014 {\"object\":\"error\",\"message\":\"This model is not available in your subscription tier\",\"type\":\"tier_not_allowed\",\"param\":null,\"code\":\"1910\",\"raw_status_code\":403}",
+          "verdict": "INCONCLUSIVE"
+        }
+      ]
+    }
+  ],
+  "h1_verdict": "INCONCLUSIVE"
+}
